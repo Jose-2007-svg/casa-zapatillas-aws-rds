@@ -42,6 +42,10 @@ Todos los módulos incluyen CRUD completo y borrado lógico (`habilitar` / `desh
 
 5. Abre en tu navegador: `http://localhost:5000/casazapatillas`
 
+## Vista previa
+
+<img src="docs/Login.jpeg" alt="Pantalla de ingreso - La Casa de las Zapatillas" width="100%">
+
 ## Diagramas de base de datos
 
 ### Modelo Lógico
