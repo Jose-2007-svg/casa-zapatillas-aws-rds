@@ -1,0 +1,16 @@
+# Nombre de la aplicacion
+spring.application.name=CasaZapatillas
+
+# Puerto del servidor
+server.port=5000
+
+# URL base del proyecto
+server.servlet.context-path=/casazapatillas
+
+# Cadena de conexion MySQL / AWS RDS
+spring.datasource.url=jdbc:mysql://TU-ENDPOINT-RDS:3306/bdcasazapatillas20262
+spring.datasource.username=TU_USUARIO
+spring.datasource.password=TU_CONTRASENA
+
+# Driver de MySQL
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
